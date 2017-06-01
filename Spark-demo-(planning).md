@@ -1,0 +1,9 @@
+# Spark demo planning and explanation
+
+## About data
+
+The data that will be used in the spark demo: 
+ * Data includes a years worth of weather data, ranging from 01.01.2015 to 01.01.2016.
+ * Data was acquired from [Finnish Meteorological Institute (FMI)](https://en.ilmatieteenlaitos.fi/open-data).
+ * Four types of data: rrday = amount of rain(?) per day, tday = days average temperature, tmin = lowest temperature reading of the day,  tmax = highest temperature reading of the day and snow = the amount of snow per day
+ * 
