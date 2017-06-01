@@ -10,5 +10,5 @@ The content will mostly consist of:
 * Step-by-step instructions to demos
 
 ### Links: 
-[https://wimmalab.github.io/](WIMMA Lab)
-(https://www.linkedin.com/in/niko-liimatainen-00ab91138/)[My LinkedIn]
+[WIMMA Lab](https://wimmalab.github.io/)
+[My LinkedIn](https://www.linkedin.com/in/niko-liimatainen-00ab91138)
