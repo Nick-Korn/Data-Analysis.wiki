@@ -2,8 +2,8 @@
 
 ## Goals of the demo
 
- * Analyzing  historical weather data with spark, visualizing said data. 
- * Learning the usage of spark.
+ * Analyzing  historical weather data with spark 
+ * Learning the usage of spark
 
 ## About data
 
