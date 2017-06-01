@@ -1,5 +1,10 @@
 # Spark demo planning and explanation
 
+## Goals of the demo
+
+ * Analyzing  historical weather data with spark, visualizing said data. 
+ * Learning the usage of spark.
+
 ## About data
 
 The data that will be used in the spark demo: 
