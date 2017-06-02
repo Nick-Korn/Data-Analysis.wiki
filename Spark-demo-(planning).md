@@ -11,9 +11,10 @@ The data that will be used in the spark demo:
  * Data includes a years worth of weather data, ranging from 01.01.2015 to 01.01.2016
  * Data was acquired from [Finnish Meteorological Institute (FMI)](https://en.ilmatieteenlaitos.fi/open-data)
  * The data was first acquired in XML format, then parsed and reformatted to .json with [this script](https://github.com/Nick-Korn/Data-Analysis/blob/master/xml_parsing.py)
- * Four types of data was found useful:
+ * Five types of data was found useful:
    * rrday = amount of rain(?) per day 
    * tday = days average temperature 
    * tmin = lowest temperature reading of the day  
    * tmax = highest temperature reading of the day and snow = the amount of snow per day
+   * snow = the amount of snow per day
 
