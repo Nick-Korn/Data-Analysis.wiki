@@ -20,6 +20,7 @@ The data that will be used in the spark demo:
 
 ## Drafts for demo (analysis with spark)
 
+What things could be analyzed: 
  * Amount, types, days and time frame of observations
  * Few different time frames
  * Value specific things
