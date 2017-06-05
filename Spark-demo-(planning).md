@@ -9,7 +9,7 @@
 
 The data that will be used in the spark demo: 
  * Data includes a years worth of weather data
- * Data was acquired from [Finnish Meteorological Institute (FMI)](https://en.ilmatieteenlaitos.fi/open-data)
+ * Data was acquired from [Finnish Meteorological Institute [FMI](https://en.ilmatieteenlaitos.fi/open-data)
  * The data was first acquired in XML format, then parsed and reformatted to .json with [this script](https://github.com/Nick-Korn/Data-Analysis/blob/master/scripts/xml_parsing.py)
  * Explanation to data thanks to a (blog post)[ropengov.github.io/general/2014/12/30/fmi-stations/] by Joona Lehtomäki
  * Five types of data was found useful and their units:
