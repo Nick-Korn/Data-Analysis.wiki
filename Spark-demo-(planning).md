@@ -40,7 +40,7 @@ The following graphs were acquired from the data with SOL-queries in Zeppelin
 ![](http://i.imgur.com/DTOLcvX.png)
 ### Daily max temp of over 20 degree Celsius
 ![](http://i.imgur.com/jnEp9zG.png)
-Daily min temp of under -20 degree Celsius
+### Daily min temp of under -20 degree Celsius
 ![](http://i.imgur.com/0y9MKKX.png)
-Days when precipitation happened, ie. when something rained or snowed (mm)
+### Days when precipitation happened, ie. when something rained or snowed (mm)
 ![](http://i.imgur.com/Dri1ZDe.png)
