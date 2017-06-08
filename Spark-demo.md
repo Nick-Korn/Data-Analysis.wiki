@@ -34,7 +34,7 @@ What things could be analyzed:
 
 The following [code](https://github.com/Nick-Korn/Data-Analysis/blob/master/spark_demo/sparkDemo.py) was used to analyze data. Zeppelin was used to visualize data.
 
-The following graphs were acquired from the data with SOL-queries in Zeppelin
+The following graphs were acquired from the data with SQL-queries in Zeppelin
 
 ### Days when there was snow in the ground (cm)
 
