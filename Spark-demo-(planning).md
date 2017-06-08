@@ -37,10 +37,28 @@ The following [code](https://github.com/Nick-Korn/Data-Analysis/blob/master/spar
 The following graphs were acquired from the data with SOL-queries in Zeppelin
 
 ### Days when there was snow in the ground (cm)
+
+SQL-query:
+![](http://i.imgur.com/p96u4Oe.png)
+Resulting diagram:
 ![](http://i.imgur.com/DTOLcvX.png)
+
 ### Daily max temp of over 20 degree Celsius
+
+SQL-query:
+![](http://i.imgur.com/i46yvo3.png)
+Resulting diagram:
 ![](http://i.imgur.com/jnEp9zG.png)
+
 ### Daily min temp of under -20 degree Celsius
+SQL-query:
+![](http://i.imgur.com/ldQrgxd.png)
+Resulting diagram:
 ![](http://i.imgur.com/0y9MKKX.png)
+
 ### Days when precipitation happened, ie. when something rained or snowed (mm)
+
+SQL-query:
+![](http://i.imgur.com/aXIMITv.png)
+Resulting diagram:
 ![](http://i.imgur.com/Dri1ZDe.png)
