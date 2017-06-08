@@ -30,3 +30,17 @@ What things could be analyzed:
    * days when precipitation happened
    * days when there was snow on the ground
 
+## Demo implementation process
+
+The following [code](https://github.com/Nick-Korn/Data-Analysis/blob/master/spark_demo/sparkDemo.py) was used to analyze data. Zeppelin was used to visualize data.
+
+The following graphs were acquired from the data with SOL-queries in Zeppelin
+
+### Days when there was snow in the ground (cm)
+![http://i.imgur.com/DTOLcvX.png]()
+### Daily max temp of over 20 degree Celsius
+![http://i.imgur.com/jnEp9zG.png]()
+Daily min temp of under -20 degree Celsius
+![http://i.imgur.com/0y9MKKX.png]()
+Days when precipitation happened, ie. when something rained or snowed (mm)
+![http://i.imgur.com/Dri1ZDe.png]()
