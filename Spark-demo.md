@@ -30,7 +30,7 @@ What things could be analyzed:
    * days when precipitation happened
    * days when there was snow on the ground
 
-## Demo implementation process
+# Demo implementation process
 
 The following [code](https://github.com/Nick-Korn/Data-Analysis/blob/master/spark_demo/sparkDemo.py) was used to analyze data. Zeppelin was used to visualize data.
 
